@@ -5,7 +5,7 @@ import toast from 'react-hot-toast'
 import { AtSign, Lock } from 'lucide-react'
 
 import loginImage from '../assets/Illustrasi Login.png'
-import logo from '../assets/logo.png'
+import logo from '../assets/Logo.png'
 import api from '../api/axios'
 import { loginSuccess } from '../features/auth/authSlice'
 

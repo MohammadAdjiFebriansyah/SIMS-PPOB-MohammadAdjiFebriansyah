@@ -4,7 +4,7 @@ import { AtSign, Lock, User } from 'lucide-react'
 import toast from 'react-hot-toast'
 
 import api from '../api/axios'
-import logo from '../assets/logo.png'
+import logo from '../assets/Logo.png'
 import loginImage from '../assets/Illustrasi Login.png'
 
 function Register() {
